@@ -1,0 +1,7 @@
+[project]
+name = "01-intro"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "notebook>=7.6.5",
+]
