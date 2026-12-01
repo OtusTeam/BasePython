@@ -74,3 +74,4 @@
 - [PythonBasic.2026-02](https://github.com/OtusTeam/BasePython/tree/PythonBasic.2026-02)
 - [PythonBasic.2026-05](https://github.com/OtusTeam/BasePython/tree/PythonBasic.2026-05)
 - [PythonBasic.2026-08](https://github.com/OtusTeam/BasePython/tree/PythonBasic.2026-08)
+- [PythonBasic.2026-11](https://github.com/OtusTeam/BasePython/tree/PythonBasic.2026-11)
