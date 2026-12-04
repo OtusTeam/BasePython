@@ -27,3 +27,4 @@
 - [Урок 24. FastAPI: шаблоны и организация мини-проекта.](lessons/lesson.24/)
 - [Урок 25. Docker.](lessons/lesson.25/)
 - [Урок 27. Хранение данных в реляционных БД. Язык SQL](lessons/lesson.27/)
+- [Урок 28. ORM: SQLAlchemy](lessons/lesson.28/)
