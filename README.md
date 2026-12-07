@@ -28,3 +28,4 @@
 - [Урок 25. Docker.](lessons/lesson.25/)
 - [Урок 27. Хранение данных в реляционных БД. Язык SQL](lessons/lesson.27/)
 - [Урок 28. ORM: SQLAlchemy](lessons/lesson.28/)
+- [Урок 29. SQLAlchemy: связи между таблицами в БД](lessons/lesson.29/)

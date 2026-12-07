@@ -1,0 +1,17 @@
+[project]
+name = "orm-db-2026-08"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Suren Khorenyan", email = "surenkhorenyan@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "sqlalchemy>=2.1.9",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+]
