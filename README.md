@@ -29,3 +29,4 @@
 - [Урок 27. Хранение данных в реляционных БД. Язык SQL](lessons/lesson.27/)
 - [Урок 28. ORM: SQLAlchemy](lessons/lesson.28/)
 - [Урок 29. SQLAlchemy: связи между таблицами в БД](lessons/lesson.29/)
+- [Урок 30. Миграции схем: alembic](lessons/lesson.30/)
